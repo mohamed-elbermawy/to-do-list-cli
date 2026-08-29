@@ -1,0 +1,14 @@
+{
+  "name": "to-do-list-cli",
+  "version": "0.0.1",
+  "description": "this app is to-do list cli",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Mohamed Elbermawy",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^15.0.0"
+  }
+}
